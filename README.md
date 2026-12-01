@@ -1,16 +1,15 @@
-# Hey, I’m Kinshuk!
+# Yo, I’m Kinshuk !!
 > + here's my entire life in one file
 
 
 ## I'm aiming for perfection in
-1. Embedded Systems and System Design Engineering 
-2. Building IoT and Automation solutions
-3. Understanding how  self-hosted VPN, NAS server and various other comm protocol work.
-
+1. Embedded System Design Engineering 
+2. Development of Vision based algos in Robotic systems.
+3. Understanding how robotics and automation can make life better.
 
 ## Currently
 + Interning at [epicure robotics](https://epicurerobotics.com/) 
-+ Learning C and building a personal server on the side.
++ Learning to build and integrate AI agents in daily life.
 
 ## Contact me
 [kinshuk2005@gmail.com](mailto:kinshuk2005@gmail.com)
